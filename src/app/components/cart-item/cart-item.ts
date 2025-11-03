@@ -18,6 +18,8 @@ import { CartItem } from '../../models/cart-item';
         <p class="price">{{ item.product.price | currency }}</p>
       </div>
 
+
+
       <div class="quantity-controls">
         <button 
           (click)="onDecreaseQuantity()" 
@@ -31,6 +33,7 @@ import { CartItem } from '../../models/cart-item';
           class="btn btn-sm">
           +
         </button>
+
       </div>
 
       <div class="item-total">
@@ -43,7 +46,9 @@ import { CartItem } from '../../models/cart-item';
         Delete
       </button>
     </div>
+
   `,
+
   styleUrls: ['./cart-item.css']
 })
 export class CartItemComponent {
@@ -52,6 +57,7 @@ export class CartItemComponent {
   @Output() quantityChange = new EventEmitter<{productId: number, quantity: number}>();
   @Output() removeItem = new EventEmitter<number>();
 
+
   onIncreaseQuantity(): void {
     this.quantityChange.emit({
       productId: this.item.product.id,
@@ -59,6 +65,8 @@ export class CartItemComponent {
     });
   }
 
+
+  
   onDecreaseQuantity(): void {
     this.quantityChange.emit({
       productId: this.item.product.id,
@@ -70,3 +78,5 @@ export class CartItemComponent {
     this.removeItem.emit(this.item.product.id);
   }
 }
+
+export type { CartItem };

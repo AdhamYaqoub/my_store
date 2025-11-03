@@ -6,6 +6,7 @@ import { CartService } from '../../services/cart';
 import { OrderSummaryComponent } from '../order-summary/order-summary';
 import { CartItem } from '../../models/cart-item';
 
+
 @Component({
   selector: 'app-checkout',
   standalone: true,
@@ -48,7 +49,6 @@ export class CheckoutComponent implements OnInit {
 
   isSubmitting: boolean = false;
 
-  // دالة جديدة للتحقق من إمكانية الإرسال
   get canSubmitOrder(): boolean {
     return !!(this.customerInfo.fullName && 
               this.customerInfo.email && 
@@ -207,7 +207,6 @@ export class CheckoutComponent implements OnInit {
       isValid = false;
     }
 
-    // تحقق من باقي الحقول بنفس الطريقة
     if (!this.customerInfo.address.trim()) {
       this.formErrors.address = 'Address is required';
       isValid = false;

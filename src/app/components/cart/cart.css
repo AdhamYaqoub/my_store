@@ -9,6 +9,7 @@
   padding: 40px;
 }
 
+
 .empty-cart p {
   font-size: 18px;
   margin-bottom: 20px;
@@ -155,6 +156,7 @@
   .cart-content {
     flex-direction: column;
   }
+  
   
   .cart-item {
     flex-direction: column;

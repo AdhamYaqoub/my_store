@@ -2,6 +2,7 @@ import { Component, Input, Output, EventEmitter } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { CartItem } from '../../models/cart-item';
 
+
 @Component({
   selector: 'app-order-summary',
   standalone: true,

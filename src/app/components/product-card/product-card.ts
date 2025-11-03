@@ -3,6 +3,7 @@ import { CommonModule } from '@angular/common';
 import { RouterModule } from '@angular/router';
 import { Product } from '../../models/product';
 
+
 @Component({
   selector: 'app-product-card',
   standalone: true,

@@ -6,6 +6,7 @@ describe('Checkout', () => {
   let component: CheckoutComponent;
   let fixture: ComponentFixture<CheckoutComponent>;
 
+  
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [CheckoutComponent]

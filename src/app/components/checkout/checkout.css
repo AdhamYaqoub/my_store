@@ -10,6 +10,7 @@
   padding: 40px;
 }
 
+
 .checkout-content {
   display: grid;
   grid-template-columns: 2fr 1fr;

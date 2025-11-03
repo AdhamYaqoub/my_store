@@ -15,6 +15,7 @@ export class ConfirmationComponent implements OnInit {
   orderNumber: string = '';
   estimatedDelivery: Date = new Date();
 
+  
   constructor(private router: Router) {
     // Get order data from navigation state
     const navigation = this.router.getCurrentNavigation();

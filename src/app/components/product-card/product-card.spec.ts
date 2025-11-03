@@ -11,6 +11,7 @@ describe('ProductCard', () => {
       imports: [ProductCard]
     })
     .compileComponents();
+    
 
     fixture = TestBed.createComponent(ProductCard);
     component = fixture.componentInstance;

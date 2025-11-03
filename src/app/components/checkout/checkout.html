@@ -8,10 +8,10 @@
 
   <div *ngIf="cartItems.length > 0" class="checkout-content">
     <div class="checkout-form">
-      <!-- Customer Information -->
       <section class="form-section">
         <h2>Customer Information</h2>
         
+
         <div class="form-group">
           <label for="fullName">Full Name *</label>
           <input 
@@ -108,7 +108,6 @@
         </div>
       </section>
 
-      <!-- Payment Method -->
       <section class="form-section">
         <h2>Payment Method</h2>
         
@@ -134,7 +133,6 @@
           </label>
         </div>
 
-        <!-- Credit Card Details -->
         <div *ngIf="customerInfo.paymentMethod === 'credit'" class="credit-card-details">
           <div class="form-group">
             <label for="cardNumber">Card Number *</label>
@@ -183,7 +181,6 @@
       </section>
     </div>
 
-    <!-- Order Summary -->
     <app-order-summary
       [items]="cartItems"
       [subtotal]="totalPrice"

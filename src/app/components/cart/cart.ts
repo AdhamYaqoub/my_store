@@ -6,6 +6,7 @@ import { CartItemComponent } from '../cart-item/cart-item';
 import { OrderSummaryComponent } from '../order-summary/order-summary';
 import { CartItem } from '../../models/cart-item';
 
+
 @Component({
   selector: 'app-cart',
   standalone: true,

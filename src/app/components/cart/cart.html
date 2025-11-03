@@ -6,9 +6,9 @@
     <a routerLink="/products" class="btn btn-primary">Shop Now</a>
   </div>
 
+
   <div *ngIf="cartItems.length > 0" class="cart-content">
     <div class="cart-items">
-      <!-- استخدام المكون الجديد -->
       <app-cart-item 
         *ngFor="let item of cartItems"
         [item]="item"
@@ -17,7 +17,6 @@
       </app-cart-item>
     </div>
 
-    <!-- استخدام المكون الجديد -->
     <app-order-summary
       [items]="cartItems"
       [subtotal]="totalPrice"

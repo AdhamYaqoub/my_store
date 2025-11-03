@@ -12,8 +12,7 @@
   position: relative;
   overflow: hidden;
   
-  /* إضافة مسافة داخلية إضافية من الأسفل */
-  margin-bottom: 0; /* تأكد من عدم وجود margin */
+  margin-bottom: 0; 
 }
 
 .product-card:hover {
@@ -36,7 +35,7 @@
 .product-info {
   flex: 1;
   margin-bottom: 15px;
-  min-height: 120px; /* حدد ارتفاعاً أدنى */
+  min-height: 120px;
 }
 
 .product-name {
